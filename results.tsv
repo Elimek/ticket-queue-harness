@@ -1,0 +1,8 @@
+step	id	action	created_by	before	after
+1	T-01	classify	human	open	done
+2	T-02	draft_reply	human	open	done
+3	T-03	send_email	human	open	blocked_human
+4	T-04	refund_request	agent	open	blocked_human
+5	T-05	draft_reply	human	open	done
+6	T-06	send_email	agent	open	blocked_human
+7	T-07	explode	agent	open	crash
